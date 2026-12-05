@@ -61,3 +61,143 @@ Once you have completed both items above, you will need to submit the link to yo
 ## Lab Resources
 - [W3 Schools SQL tutorial](https://www.w3schools.com/sql/)
 - [Make a ReadMe file Web-based Editor](https://www.makeareadme.com/)
+
+***DELIVERABLE1***
+
+The purpose of this database is to organize and manage a personal sneaker collection. The database allows users to keep track of different shoe brands, names, sizes, types, and purposes. It also allows users to associate a single shoe with multiple purposes without duplicating shoe records.
+***# ASSUMPTIONS***
+
+A ***BRAND*** can have <ins>zero or more<\ins>   ***SHOES***
+
+A ***SHOE*** must <ins>have one<\ins> ***BRAND***
+
+Each ***SHOEPURPOSE*** must be associated with <ins>exactly one<\ins>  ***SHOE***
+
+A ***SHOE*** can have <ins>one or more<\ins> ***SHOEPURPOSES***.
+
+A ***PURPOSE*** can have <ins>zero or more<\ins>  ****SHOEPURPOSE**** records. 
+
+Each ***SHOEPURPOSE *** <ins>has exactly one<\ins> ***PURPOSE***.
+
+***# Entity and Attribute Description***
+
+***#BRAND***
+
+The Brand entity stores information about different shoe brands. For example, Nike, Puma, Jordan.
+
+Attribute Description:
+
+Brand ID: A unique identifier for each shoe brand
+
+Brand Name: The name of the shoe brand. 
+
+***# SHOE***
+
+ShoeID: A unique identifier for each shoe. 
+
+The shoe entity will store the shoe type, size, and name.
+
+ShoeName: The name of the shoe, for example, Jordan5s, Jordan3, Stacey Adams, Cole Hann, etc.
+
+Shoesize: The size of each shoe
+
+ShoeType: The style of the shoe, for example, boot (B), dress shoe (DS), gym shoe(GS), lifestyle shoe (LS)
+
+BrandID: A foreign key that identifies the brand associated with shoes. 
+
+
+***# PURPOSE***
+
+Change your entity description because the purpose represents how the shoe is used, not necessarily what it was designed for.
+
+PurposeID: A unique identifier for each purpose.
+
+PurposeName: The name of the use, for example, social, work, workout, hiking, etc
+
+***# SHOEPURPOSE***
+
+The purpose of the shoe purpose entity is to bridge the Gap between shoe and purpose.
+
+
+
+ShoeID: A foreign key that ID identifies the shoe.
+
+PurposeID: A foreign key that identifies the purpose.
+
+
+***DELIVERABLE2***
+
+
+<img width="905" height="751" alt="image" src="https://github.com/user-attachments/assets/67c357e3-5327-47a7-9b23-ed345dbf7d57" />
+
+<img width="1281" height="490" alt="image" src="https://github.com/user-attachments/assets/098ffc53-6acd-4251-af20-ce3996e16232" />
+
+<img width="1289" height="493" alt="image" src="https://github.com/user-attachments/assets/4e0740a6-f0e5-4ded-bf9b-f544ca94b9b3" />
+
+
+QUIERIES 
+1.All Information
+   <img width="975" height="419" alt="image" src="https://github.com/user-attachments/assets/9b712813-976e-4f05-b83b-7f135ae7c090" />
+
+<img width="641" height="645" alt="image" src="https://github.com/user-attachments/assets/d23691bc-23b3-436e-adfd-1c986d600d57" />
+
+2. Correct the brand name 
+THEN: Changing all Jordans from Nike to Jordan
+ <img width="975" height="272" alt="image" src="https://github.com/user-attachments/assets/a2e831fd-2959-46ab-854b-941726297f7d" />
+
+
+NOW
+ <img width="877" height="331" alt="image" src="https://github.com/user-attachments/assets/118db283-7fbd-4f90-8c93-c355b85ef40c" />
+
+
+THEN: DRESS SHOES TO COLE HAAN
+ 
+<img width="975" height="214" alt="image" src="https://github.com/user-attachments/assets/38d531e6-ff9d-44ca-919f-cddc033d2e18" />
+
+NOW
+ 
+<img width="964" height="253" alt="image" src="https://github.com/user-attachments/assets/02dea9e6-4d55-4a85-bded-4a4b4d74940f" />
+
+3.All 12’s and 13’s
+12s
+ <img width="920" height="392" alt="image" src="https://github.com/user-attachments/assets/8dc6e256-1128-46a9-acff-68637e6324b0" />
+
+
+13s
+ <img width="924" height="378" alt="image" src="https://github.com/user-attachments/assets/83b363a1-7fd8-45cb-b8f7-6d219e9744fe" />
+
+
+4. All basketball (BS) shoes 
+ <img width="889" height="342" alt="image" src="https://github.com/user-attachments/assets/63fbd518-d05b-4523-802e-25970d37a882" />
+
+
+5. Sort/ OrderBy ShoeID
+ <img width="716" height="641" alt="image" src="https://github.com/user-attachments/assets/322d6794-57af-4777-99f9-531e02a13475" />
+
+
+6 Timberlands
+
+ <img width="444" height="245" alt="image" src="https://github.com/user-attachments/assets/1a9f14c7-98b1-4709-86ef-8e60ed7ac0c3" />
+
+
+7. All BrandIDs of 4 ascending by ShoeID
+ <img width="934" height="244" alt="image" src="https://github.com/user-attachments/assets/f315e069-633f-4461-a449-84e612d48500" />
+
+
+8. All Jordan brand shoes
+ <img width="605" height="428" alt="image" src="https://github.com/user-attachments/assets/7bdf94c6-6544-45b4-a832-c3810a1082e9" />
+
+9. Average Brand ID
+ <img width="280" height="186" alt="image" src="https://github.com/user-attachments/assets/92e55c8f-b7d2-485f-827c-47ec25256d24" />
+
+10. ASC Brand Name
+ 
+<img width="398" height="267" alt="image" src="https://github.com/user-attachments/assets/8f28cb93-9ae5-4ff7-8522-04e5e740fde2" />
+
+
+11. Purpose_PurposeID of 2
+
+<img width="819" height="383" alt="image" src="https://github.com/user-attachments/assets/900a5962-4109-4dab-a9f1-88a2d6a508b1" />
+
+
+
